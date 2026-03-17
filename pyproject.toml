@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "pyproject-deps"
+version = "0.1.0"
+description = "CLI tool to unify and synchronize dependencies across multiple pyproject.toml files"
+requires-python = ">=3.10"
+dependencies = ["toml>=0.10.2", "tomlkit>=0.14.0"]
+
+[project.scripts]
+pyproject-deps = "pyproject_deps:main"
